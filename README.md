@@ -62,6 +62,7 @@ Modern luxury e-commerce flagship featuring dynamic inventory management and sec
 [![Sitecore Stack Exchange](https://img.shields.io/badge/Sitecore_Stack_Exchange-Profile-EB1F1F?style=for-the-badge&logo=stackexchange&logoColor=white)](https://sitecore.stackexchange.com/users/18523/zain-arshad)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://zainarshad-portfolio.vercel.app/)
 [![Upwork](https://img.shields.io/badge/Upwork-Hire_Me-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01b46164b1e29f5cef)
+[![Blog](https://img.shields.io/badge/Tech_Blog-Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white)](https://zainarshad.hashnode.dev/)
 
 <!-- Uncomment once your Hashnode blog URL is live:
 [![Blog](https://img.shields.io/badge/Tech_Blog-Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white)](https://zainarshad.hashnode.dev/)
