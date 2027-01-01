@@ -53,6 +53,11 @@ Production-verified **Sitecore Content SDK 2.5.2 + Next.js 16 App Router** start
 - **Includes:** `npm run audit:jss` legacy JSS scanner, `ContentHubMediaCard.tsx` (0 kB Server Component), Content Hub `images.remotePatterns`, `SearchIsland.tsx` (`@sitecore-search/react` Client boundary), and animated architecture diagrams.
 - **Companion Guide:** [Migrating from Sitecore JSS to Content SDK 2.0 (Next.js 16 App Router)](https://zainarshad.hashnode.dev/migrating-sitecore-jss-to-content-sdk-2-nextjs-app-router)
 
+#### 🔄 [sitecore-contenthub-search-ingestion](https://github.com/zainarshad16/sitecore-contenthub-search-ingestion) *(Open Source)*
+Event-driven **Sitecore Content Hub DAM → Sitecore Search Ingestion API v1** TypeScript pipeline with a zero-credential local simulator (`npm run simulate`).
+- **Includes:** Azure Service Bus Function trigger, `M.PublicLink` Pending race-condition guard, `DELETE ?locale=all` lifecycle purges, 13-attribute CEC schema, Next.js 16 `<DamSearchIsland />`, and 8 automated unit tests.
+- **Companion Guide:** [Indexing Sitecore Content Hub DAM Assets into Sitecore Search & Next.js 16](https://zainarshad.hashnode.dev/indexing-sitecore-content-hub-dam-into-sitecore-search-nextjs-16)
+
 #### 🏢 [CWS.com](https://www.cws.com/) — Enterprise Composable Sitecore Architecture *(7 Kings Code)*
 End-to-end enterprise headless DXP engineering for a globally recognized brand.
 - **Stack:** Sitecore XM Cloud, Next.js, GraphQL, Azure DevOps, SSG/ISR edge delivery.
@@ -66,6 +71,8 @@ Full-stack clinical diagnostic web platform classifying brain tumors from MRI sc
 ---
 
 ### Latest Technical Writing
+
+- 📝 **[Indexing Sitecore Content Hub DAM Assets into Sitecore Search: Event-Driven Ingestion API Pipelines & Next.js 16](https://zainarshad.hashnode.dev/indexing-sitecore-content-hub-dam-into-sitecore-search-nextjs-16)** *(Hashnode · featured in Sitecore Slack `#blogfeed`)*
 
 - 📝 **[Migrating from Sitecore JSS to Content SDK 2.0 (Next.js 16 App Router): Production Checklist & 5 Real Gotchas](https://zainarshad.hashnode.dev/migrating-sitecore-jss-to-content-sdk-2-nextjs-app-router)** *(Hashnode · also on [Medium](https://medium.com/@zainarshad16/migrating-from-sitecore-jss-to-content-sdk-2-0-df6628ec2abb))*
 
